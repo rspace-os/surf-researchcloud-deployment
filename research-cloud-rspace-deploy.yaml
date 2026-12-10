@@ -23,7 +23,7 @@
     creds_file: "/data/{{ storage_name }}/.secrets/db-creds"
     researchdrive_url_default: "researchdrive.surf.nl"
     nginx_rspace_location_conf: "/etc/nginx/app-location-conf.d/rspace.conf"  
-    sso_unprotected_paths: "public|api|styles|scripts|resources|images|wopi|monitoring|ssoinfo|logout"  
+    sso_unprotected_paths: "public|ui|api|styles|scripts|resources|images|wopi|monitoring|ssoinfo|logout"  
     backdoor_admin_username: "rspacebackdoor"  
     backdoor_admin_email: "rspacebackdoor@{{ server_hostname }}"  
     backdoor_admin_marker: "/data/{{ storage_name }}/.secrets/backdoor-admin-created"  
